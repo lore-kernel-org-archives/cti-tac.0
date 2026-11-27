@@ -1,133 +1,135 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=pass header.oldest-pass=0 smtp.remote-ip=140.211.166.133
+Authentication-Results: smtp.subspace.kernel.org; arc=pass header.oldest-pass=0 smtp.remote-ip=140.211.166.138
 ARC-Seal: i=2; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=pass;
-	t=1795796110;
-	b=qhPxgnrq7Zavh6gTZy2x9hVabeQhDL0yo9HtmjFOgwCmgN7U8IT08FJfe7CG160XxP5X
-	 hzpoi11IZjPlNfaYifBKQjTnLEcVGy0hZAnYsPbIwCP9mUQxBnfBIGnnNDP3Lz3c5pYON
-	 yLND30e0uOCXXZgs6y1zo5Vp9cx+KkUWSNHTHnYkmzHGGvOfTyTW/W/IVtHgxr0ySy+fr
-	 x8xPxHPvAwSOrHkrW5OL/czwZXNiPGG+twTnl1Dl7xhJCR29KVSfmpphcXijdVbK6LZpi
-	 D3Fxy1gHo7FXM9nhvQq+UqpScw3ZtWsqeejmX6PsFt1re2M2rCAZ33RaSOZirmNk4lw==
+	t=1795796157;
+	b=KqivmZmyeGhnFuRoq6g7TuW4xWZyFm7++J+TpObCcDHwDsJQpWszzLoIiY/Ej/YPJamg
+	 tVvIwTAgfUrLuVmD0hMJPhp9A5XEEkZu+YaJ91ULcksbQPtvmMF0dunenH8ydjNSen8/G
+	 0eKgOaVAUdhp2+6mRY7/th/1HsL5nec0ujNYUzUsSqKb+ySWf57LwxJHMw5EROYX2hvFW
+	 2uGvK7OclTCddIyBY1pN4Npe9WfRveFUOD/QuhOoyp1xHhfJW2tK/NTCS/PlOtEGedXTX
+	 /kgkc7RBrgvP1A8dQENBR42AQCi4oUobjn1puotFq7lsUSmcIixKK0lWxiVE4BS9mrQ==
 ARC-Message-Signature: i=2; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1795796110;
+	a=rsa-sha256; c=relaxed/relaxed; t=1795796157;
 	h=Received:X-Virus-Scanned:X-Spam-Flag:X-Spam-Score:X-Spam-Level:
 	 X-Spam-Status:Received:ARC-Filter:Received-SPF:Received:
-	 DKIM-Signature:Received:X-MC-Unique:X-Mimecast-MFC-AGG-ID:Received:
-	 X-Google-DKIM-Signature:X-Gm-Message-State:X-Gm-Gg:X-Received:
-	 X-Received:Received:Message-ID:Date:MIME-Version:User-Agent:To:From:
-	 Subject:Autocrypt:Organization:X-Mimecast-Spam-Score:
-	 X-Mimecast-MFC-PROC-ID:X-Mimecast-Originator:Content-Language:
-	 Content-Type:Content-Transfer-Encoding;
-	bh=nvMp6gvf+w/LoGHtQGUQj8TsudVbG+jJlgq0waKhnXs=;
-	b=nwaqLWlIT7HnEFhjUfIkWrEenFSY7Cap9FJ+oDbY9ixBok1soxGbEqkeWTIcBhd4yPdv
-	 CkQKgi2QCiehVa4Hhd4CDIs92rAStQVBqXkpEJYHZg/fxth8AS2E1dhlS9Evp/HHiNpKw
-	 1VlG2KtoX4NHeTj51ZDhEEbmYHR8rl3pNxPKj+7MkjbC1/rBJgWZohNeIV4qzjM5+acKy
-	 DibeLQy6zijNu+nSD0h04mIP9z1bUSaIarhe1UR9jzE80ffWPYlSJldY928aoHpiuktNx
-	 YWeFMl+t0UhZ5wjP0lPzw6wPHfvQo5RResRgLcISo2siaosIud/PsA0ZgL3tAMLQcpg==
+	 DKIM-Signature:X-MC-Rep:Received:X-MC-Unique:X-Mimecast-MFC-AGG-ID:
+	 Received:X-Google-DKIM-Signature:X-Gm-Message-State:X-Gm-Gg:
+	 X-Received:X-Received:Received:Message-ID:Date:MIME-Version:
+	 User-Agent:To:From:Autocrypt:Organization:Subject:
+	 X-Mimecast-Spam-Score:X-Mimecast-MFC-PROC-ID:X-Mimecast-Originator:
+	 Content-Language:Content-Type:Content-Transfer-Encoding;
+	bh=8fWtIPKKwnyxrLOBi5fC0sTeZtMqEp1dJdAxeNG5uhU=;
+	b=qJ9MkCf4rKmmdeg6E4bCbbK9NyV3Nn56MveDx7itxU1+ABjox/9N3pQl1c6XrBCq/EWF
+	 Ziwf6pNDi9a0C5rn8bYOvMJ5t8cDHF0xGm/FrkiBlHqegzFYos8ur6jWBb9qlYnhxrTre
+	 EexsnSSmGFdg4uJ1VIKxyxlfD33i77sjv3qjVbbJpY86B9whvQqFoJ9oPZygpt51VEGyd
+	 ZzOMypr7VHGG/XwNcAITTvfS5+KqwJbno6bdZ6ZfsJxub1V8Fkwmy4ne3tI6l5Ox2Zihp
+	 wIPTZ/ThBslcJUqbC9ahZhM1cLivsFPYNRS9eNMcaH3v0mBzi6cw2FOXszBwPClHuaw==
 ARC-Authentication-Results: i=2; smtp.subspace.kernel.org; 
-	dkim=pass header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=Nv8qhj6u;
-	arc=pass header.oldest-pass=0 smtp.remote-ip=140.211.166.133
-Received: from smtp2.osuosl.org (smtp2.osuosl.org [140.211.166.133])
+	dkim=pass header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=gPOfkzzV;
+	arc=pass header.oldest-pass=0 smtp.remote-ip=140.211.166.138
+Received: from smtp1.osuosl.org (smtp1.osuosl.org [140.211.166.138])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 05DD7606A31F
-	for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 16:15:09 +0000 (UTC)
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 77E48606A31E
+	for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 16:15:57 +0000 (UTC)
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (1024-bit key) header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=Nv8qhj6u
+	dkim=pass (1024-bit key) header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=gPOfkzzV
 Received: from localhost (localhost [127.0.0.1])
-	by smtp2.osuosl.org (Postfix) with ESMTP id A885F40593
-	for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 16:15:09 +0000 (UTC)
+	by smtp1.osuosl.org (Postfix) with ESMTP id 31849812CB
+	for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 16:15:57 +0000 (UTC)
 X-Virus-Scanned: amavis at osuosl.org
 X-Spam-Flag: NO
-X-Spam-Score: -2.063
+X-Spam-Score: -1.073
 X-Spam-Level:
-Received: from smtp2.osuosl.org ([127.0.0.1])
- by localhost (smtp2.osuosl.org [127.0.0.1]) (amavis, port 10024) with ESMTP
- id SWrqTWjqM5tG for <cti-tac@lists.linuxfoundation.org>;
- Fri, 27 Nov 2026 16:15:08 +0000 (UTC)
-ARC-Filter: OpenARC Filter v1.3.2 smtp2.osuosl.org 7B20740579
-Authentication-Results: smtp2.osuosl.org; arc=none smtp.remote-ip=170.10.129.124
-ARC-Seal: i=1; d=osuosl.org; s=arc; a=rsa-sha256; cv=none; t=1795796108;
-	b=it6YoVwaPgN5CpXYYq/Zgr7zl8Gvk9/CQTbvcSVnTSCGibBcRfIVLwpnyQMv97JjpNGU
-	 ARGJ5IBino6VWwqNI5P4n2xg2K9YiQ07gWBbqcEsqWgbE0qBDbBtrZ+j3/IBO3zKURJ37
-	 WBU23ZWqMnLSKanGcZ0rZPk0fr/A++xCPDaB3DVJF27XgeByKlWDCOHighiOPiiqrdwqp
-	 a8S+7b/YA5I4laKMYUla4DhEBqpd7/KVEK3sc2QiBfQIHEgVncO4A7ZBY2aCs+NZZXqJw
-	 eFDHN/YQgkN0EDuVstTwQAk4TFPdYOvSJelrk2aZtzOlpE+0OCWeqRJbM9cIXeP63sQ==
+Received: from smtp1.osuosl.org ([127.0.0.1])
+ by localhost (smtp1.osuosl.org [127.0.0.1]) (amavis, port 10024) with ESMTP
+ id 6FW9D3cvnSgY for <cti-tac@lists.linuxfoundation.org>;
+ Fri, 27 Nov 2026 16:15:56 +0000 (UTC)
+ARC-Filter: OpenARC Filter v1.3.2 smtp1.osuosl.org 9BC5B812B4
+Authentication-Results: smtp1.osuosl.org; arc=none smtp.remote-ip=170.10.133.124
+ARC-Seal: i=1; d=osuosl.org; s=arc; a=rsa-sha256; cv=none; t=1795796154;
+	b=rDu7e02DSOzlibQXzsP8zP4Jn/NXyiWGb3+RVmQ2uZZPR9zOjEgQVzvBd5/X3YD7Le8s
+	 Ey36Hn2g2w1WwpNDMyNV/jRgUcaJ6XhX+5btq15Xqnr8ho8QQHx+alH/6Ylr/na14zW69
+	 HeDZVKOaxy9fFQ0+w6gnrp4DYnI7JkhLgjfjsBh0VqOzy5TVV0hj5U+BikKtIv0ELrili
+	 fVHSsA6RhO2QR7WIe2mZHX1lcQI0e6BblNosn+DIknL9Pj1PlqQ+yPgevud/CoVu+/6VV
+	 WHclhHKgDr4EucWLznv+6a+s3m0cnVc6X+0FyvplxJPpJ7YPCCxrV6aU8NnmTyyw77Q==
 ARC-Message-Signature: i=1; d=osuosl.org; s=arc; a=rsa-sha256;
-	c=relaxed/relaxed; t=1795796108;
-	h=Received-SPF:DKIM-Signature:Received:X-MC-Unique:
+	c=relaxed/relaxed; t=1795796154;
+	h=Received-SPF:DKIM-Signature:X-MC-Rep:Received:X-MC-Unique:
 	 X-Mimecast-MFC-AGG-ID:Received:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:X-Received:Received:Message-ID:
-	 Date:MIME-Version:User-Agent:To:From:Subject:Autocrypt:Organization:
+	 Date:MIME-Version:User-Agent:To:From:Autocrypt:Organization:Subject:
 	 X-Mimecast-Spam-Score:X-Mimecast-MFC-PROC-ID:X-Mimecast-Originator:
 	 Content-Language:Content-Type:Content-Transfer-Encoding;
-	bh=nvMp6gvf+w/LoGHtQGUQj8TsudVbG+jJlgq0waKhnXs=;
-	b=tOQP2Bcb/R9PxfJSvQGON+LTLrnc4erIjeDqVlQ+5sLCGsYj7A2zVR1HVVSyeS/a30uF
-	 1ccozCj9h5fotFK/tZ0WE//eb2Z25ubXYafejV3AHCx9Gqq53vzRzieE4FAfzFE/j8aTp
-	 IzxsrHwQuOknYhGVLsi+uipgLty7t22DPaexxTIT6r1e1r0GAI/3czJtD2HXJlcFj58QV
-	 fdgeih898teJzo4QVaJy/st+3zLzxTP1mwkrpvlDeMocjVE7OJYh0GDcWUAJgxcl56rIk
-	 Geu9QhvHDPqSQXtJseq3rOcdCPCFB/2ChIsC/8pSRyzvKkr6Uqo0P8VN+ur13DR4yXQ==
-ARC-Authentication-Results: i=1; smtp2.osuosl.org; 
+	bh=8fWtIPKKwnyxrLOBi5fC0sTeZtMqEp1dJdAxeNG5uhU=;
+	b=E7CSgLxktAKhZJ/gadkDJPE9yRQEnjjgWhJ4sMQ9UVibcaVxFPNBi5uY84pksXtjtxGI
+	 F832h0fpt+N/+/N82P+qBfXCitReK30IqM/L/Dk/aTXpJ/WmN6sW+1bcDdfTPz+1o2E5T
+	 Ler5oBf5ctOpGDWnjrSoMzjd2EYC6z0arhyQmXFenIcXr9hyJcjZkYoT8cWhzaWiUBbX2
+	 AKgOsbRvBmkRhxefaMKwUEGRRSxljwAVu9KFogx/9QVwtfTCMGHRzFpLxSHqP/Qo/LLcn
+	 9dWByMtQD0p9YRSX+R3wk6xEif5BbU3ilwK161yXlDuo2PTLhCbsQ27ZmnoXiYC5MzQ==
+ARC-Authentication-Results: i=1; smtp1.osuosl.org; 
 	dmarc=pass header.from=redhat.com;
-	dkim=pass header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=Nv8qhj6u;
-	arc=none smtp.remote-ip=170.10.129.124
-Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=170.10.129.124; helo=us-smtp-delivery-124.mimecast.com; envelope-from=carlos@redhat.com; receiver=<UNKNOWN> 
-Authentication-Results: smtp2.osuosl.org; dmarc=pass (p=quarantine dis=none) header.from=redhat.com
-Authentication-Results: smtp2.osuosl.org;
-	dkim=pass (1024-bit key) header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=Nv8qhj6u
-Received: from us-smtp-delivery-124.mimecast.com (us-smtp-delivery-124.mimecast.com [170.10.129.124])
-	by smtp2.osuosl.org (Postfix) with ESMTPS id 7B20740579
-	for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 16:15:03 +0000 (UTC)
+	dkim=pass header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=gPOfkzzV;
+	arc=none smtp.remote-ip=170.10.133.124
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=170.10.133.124; helo=us-smtp-delivery-124.mimecast.com; envelope-from=carlos@redhat.com; receiver=<UNKNOWN> 
+Authentication-Results: smtp1.osuosl.org; dmarc=pass (p=quarantine dis=none) header.from=redhat.com
+Authentication-Results: smtp1.osuosl.org;
+	dkim=pass (1024-bit key) header.d=redhat.com header.i=@redhat.com header.a=rsa-sha256 header.s=mimecast20190719 header.b=gPOfkzzV
+Received: from us-smtp-delivery-124.mimecast.com (us-smtp-delivery-124.mimecast.com [170.10.133.124])
+	by smtp1.osuosl.org (Postfix) with ESMTPS id 9BC5B812B4
+	for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 16:15:52 +0000 (UTC)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=redhat.com;
-	s=mimecast20190719; t=1795796102;
+	s=mimecast20190719; t=1795796153;
 	h=from:from:reply-to:subject:subject:date:date:message-id:message-id:
 	 to:to:cc:mime-version:mime-version:content-type:content-type:
 	 content-transfer-encoding:content-transfer-encoding:autocrypt:autocrypt;
-	bh=nvMp6gvf+w/LoGHtQGUQj8TsudVbG+jJlgq0waKhnXs=;
-	b=Nv8qhj6uWDwiiBF02c5NaP5d5X8SM4D43B0Jj5DS28JxU7m88tMSwDnnb2bypyCybSi4rR
-	ufFrHBBL/uAAAtpcHLB6W6J4XktSg3QpLoOhgodhpE1XdZ32WL/HLC/U38m8rnqyjGAs8F
-	JkkA5gK6CyjUpvKJzyOW28CYSlSX03w=
-Received: from mail-qv1-f72.google.com (mail-qv1-f72.google.com
- [209.85.219.72]) by relay.mimecast.com with ESMTP with STARTTLS
+	bh=8fWtIPKKwnyxrLOBi5fC0sTeZtMqEp1dJdAxeNG5uhU=;
+	b=gPOfkzzVzdjwGOAAxAIDKTJYRoNa5kKeCd6yYH9fBgfwJl7uxpgEga76i2t5qeTcwi571K
+	SRCVIgAbAAzZJBS91UrMDAxjCleP9kdY5tkpQSE4TvWsHM3mCOt5M+7fhL7Khhp5uNtzcC
+	OyHdaK4qygsp/wdONRW7g8eQnUJGcsI=
+X-MC-Rep: binary re single
+Received: from mail-qk1-f199.google.com (mail-qk1-f199.google.com
+ [209.85.222.199]) by relay.mimecast.com with ESMTP with STARTTLS
  (version=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384) id
- us-mta-669-rH-xFmKTNg2iW_XOGnz0kw-1; Fri, 27 Nov 2026 16:15:00 +0000
-X-MC-Unique: rH-xFmKTNg2iW_XOGnz0kw-1
-X-Mimecast-MFC-AGG-ID: rH-xFmKTNg2iW_XOGnz0kw_1795796100
-Received: by mail-qv1-f72.google.com with SMTP id 6a1803df08f44-92104826f9bso148485476d6.1
-        for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 08:15:00 -0800 (PST)
+ us-mta-8-35hPgFmrNqq5WgH4HgDycw-1; Fri, 27 Nov 2026 16:15:49 +0000
+X-MC-Unique: 35hPgFmrNqq5WgH4HgDycw-1
+X-Mimecast-MFC-AGG-ID: 35hPgFmrNqq5WgH4HgDycw_1795796148
+Received: by mail-qk1-f199.google.com with SMTP id af79cd13be357-9308eafb465so1583244485a.2
+        for <cti-tac@lists.linuxfoundation.org>; Fri, 27 Nov 2026 08:15:48 -0800 (PST)
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1795796100; x=1796400900;
-        h=content-transfer-encoding:content-type:organization:autocrypt
-         :subject:from:to:content-language:user-agent:mime-version:date
+        d=1e100.net; s=20260707; t=1795796148; x=1796400948;
+        h=content-transfer-encoding:content-type:subject:organization
+         :autocrypt:from:to:content-language:user-agent:mime-version:date
          :message-id:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=nvMp6gvf+w/LoGHtQGUQj8TsudVbG+jJlgq0waKhnXs=;
-        b=lfRFp/Qre0X8lwKEeuDDmb/481bAvqlzBr0B3Bib6akqsub8bAsYO/SXTjGjH6CUdO
-         q06fFzyRoZXSxijq+nX3/wgAmyyIczIdxYCTQ1Xxix97Pf+Wa4f4Wpf6LLofYtoJ4MsP
-         fCWouuatvnaJ7qOsSMb5JYjEDChwLofzuaQGllQS839pecu+gQuSnCQFglPWAwKPQWxv
-         S7SO8jcH2/hSkuOcC2hb1JsZhcxy6HoAIOnh3JGJ8i583axxu8Cj8d3wqeZFItx/pV8v
-         zDgfVCwiKWe/UtNklMWqhzCi4UXQmXaL7cp2PH8Vehabw+FGqPmwe2meMxkXHT5VioiC
-         xXSQ==
-X-Gm-Message-State: APuU4Z+IAzAzUhEBQCuVzdNNqzJjSK4xEOLbjudsUBD82A/FwhouVdH5
-	mdH/ZixLczRIFld5z/YuYzk+q/Nkaudr58sofRQmOAo9T7QjeE0e87riY9gkaCJHzmjPEATE72T
-	VlFW4qotvKBAXLOfp4dUF9fSdTktbOqGHYCDsf+j34+yXZj+FSqm7K7nCgZ9JMYfVcCbiDCSWSV
-	z5KEa64/32UzH5Qo+kVIXD8LUQkWclf72gV38dvpqzkVV/rw4/9mC8ng==
-X-Gm-Gg: AZFdTZe16Z1PPVY4zXJ645LnMPU6foBeEovtS3xdUAMA8R6qfUOWIzYVT2t+1JHR2jY
-	iVLhntYeFWcMfpmnYdVCCpQGXZm9dwDLiZAYhJgOezYITiTzRK9E1aaaYNW1WRbDGhOkhuPtLwO
-	k0gf4J3uGTwp6TY53ZuLeC8oLdPbD7GiorcqPOTWETZb96+QyjfGSGZBXeveMrg7/1CcNq1L+ut
-	DjKzV/hkNZAWsZtcnkQk50vB8i79vtND/JBrcA+sB55AVjFaZriX3u9T4aZQGsZYorEwgv5Hrg4
-	1vHil1Wj8obq2VGTjp97NWo7FWRfFs8DCpSmWqJ2CIGu0lbkJg1ptMTuGUMNBTYZwdGWGMKGhZF
-	Heo1FrifvjbXERg/yGynYvr4je68rkEpvZpHk3Ofb704beYrBqPMZAmuaqCOEUHcAX09FmwXEkN
-	UMZyaUXQX/YgHqYolWwQ82FdC8xhjJplDNrt3S670hcJWkBiE5
-X-Received: by 2002:a05:6214:62d1:20b0:90e:96a9:4c5d with SMTP id 6a1803df08f44-92134abf5bbmr356092756d6.15.1795796099668;
-        Fri, 27 Nov 2026 08:14:59 -0800 (PST)
-X-Received: by 2002:a05:6214:62d1:20b0:90e:96a9:4c5d with SMTP id 6a1803df08f44-92134abf5bbmr356092056d6.15.1795796098919;
-        Fri, 27 Nov 2026 08:14:58 -0800 (PST)
+        bh=8fWtIPKKwnyxrLOBi5fC0sTeZtMqEp1dJdAxeNG5uhU=;
+        b=FINmuOEiLTiv7F1dpF7Vpjk3KMPZ+hFfUfTpjp8usIINIzW1zBew0uo1/UixYgAjiN
+         0W+EVF8pnkTb/CMbXuV03mwMTOpg1ThSCrrrdfJPcibjzrpNYY4mloGgk7yLsV74Xq1K
+         GwB4QaBHu/vrRvHj4js+el6ZzBaSHp9ogsmUUVhKYNj1AZPxGOijB+kweK0TOftkzr6a
+         e8BG+rVNlAXCgbDVglrM0DJbu2L5YraUW/bcsNx6g64tJE/JbQgC/bpEXA4nfz5CXGOA
+         S/q8Zf8Ls+BxsjKrgBXNsDcOrZecg/ec/RQ9PI/EqyNeTp/AT/hbVwTCpR63ZaplHf60
+         17EQ==
+X-Gm-Message-State: APuU4Z81qxLUQeD+UkbsKlStViezdIqWRlNx4XE9enckXPg/QG6sphsh
+	845GnNF9F+NWnV8Ht/w31g/aylSdJ8Rt9d4ds1TtZC15MxWe99Wd8S+dn+4Yf0rkNFGkxZoJN4n
+	rMNqs4Aw9KbZrvWL95a5aR4mhy5/DhaakInRwQKGRmOHS4oHXk4TlORn338PZzULFIs9hqrMRYe
+	ldgY81wTUl+HToTHsdpbFTF4Ts3UseBWNjuP5Zl1H923vJ40GWtX4umA==
+X-Gm-Gg: AZFdTZclU7412WOCmRGQ30leQNphrAWLPFzxrzXWDBY6UATwZHo0niCtAkdIpJ2g7Cv
+	Wpvz38dqWW9r1XRe9rsB0pNHRp/Or1kJ9e/beUftZ7PLGfswvDrZ4GbE/9m2JQybqDaQGrnuJFH
+	WUfySrdR5qflUWY4Fj0xU86/Fjp1dC+ZM05ehJgsrVLImP8K6YwZATjMUq5eZy+JQl1Z0Xb/IPf
+	ElUyQwMkeVA3n6nkArsDDQ9at71ZcipeWlE9MCDkHj5kWv6Er6ZX/DArn0xjcHj5j2tKYo17g0W
+	VQRIXphGbizhtjLEcSAGa+Hby649x8faK5n6e/jo0Uymr0fJrNzJkaR5vYTL8dPwuUtLOYpL7+S
+	SevJqQv3gFWQPD7ioFMOB2numvzvhCHFG39cz4k0rVWWv/j37jy3pBs+EPX9AT/whtq+jAYddV0
+	XsIWQGU+ZQBL8KyiwUl5K9K8RNg9v/mnmKSsVHaMRM8EqFuhyN
+X-Received: by 2002:a05:620a:6607:b0:93f:2c95:658c with SMTP id af79cd13be357-949ba99c7cemr4418395785a.14.1795796148359;
+        Fri, 27 Nov 2026 08:15:48 -0800 (PST)
+X-Received: by 2002:a05:620a:6607:b0:93f:2c95:658c with SMTP id af79cd13be357-949ba99c7cemr4418384385a.14.1795796147621;
+        Fri, 27 Nov 2026 08:15:47 -0800 (PST)
 Received: from [192.168.0.116] ([198.48.244.52])
-        by smtp.gmail.com with ESMTPSA id 6a1803df08f44-921349b081csm217567266d6.7.2026.11.27.08.14.57
+        by smtp.gmail.com with ESMTPSA id af79cd13be357-949bb4219c4sm1865688485a.41.2026.11.27.08.15.46
+        for <cti-tac@lists.linuxfoundation.org>
         (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
-        Fri, 27 Nov 2026 08:14:57 -0800 (PST)
-Message-ID: <7fda4740-7e64-49e1-b02c-d29ad5604578@redhat.com>
-Date: Fri, 27 Nov 2026 11:14:56 -0500
+        Fri, 27 Nov 2026 08:15:46 -0800 (PST)
+Message-ID: <fd075f50-b689-401c-8e8c-b583ecc5e706@redhat.com>
+Date: Fri, 27 Nov 2026 11:15:46 -0500
 X-Mailing-List: cti-tac@lists.linuxfoundation.org
 List-Id: <cti-tac.lists.linuxfoundation.org>
 List-Post: <mailto:cti-tac@lists.linuxfoundation.org>
@@ -138,11 +140,8 @@ List-Owner: <mailto:cti-tac+owner@lists.linuxfoundation.org>
 Precedence: list
 MIME-Version: 1.0
 User-Agent: Mozilla Thunderbird
-To: CTI TAC <cti-tac@lists.linuxfoundation.org>,
- Joseph Myers <josmyers@redhat.com>, Siddhesh Poyarekar
- <siddhesh@gotplt.org>, Sudakshina Das <Sudi.Das@arm.com>
+To: CTI TAC <cti-tac@lists.linuxfoundation.org>
 From: Carlos O'Donell <carlos@redhat.com>
-Subject: Please test the online read-only git pull mirror for glibc?
 Autocrypt: addr=carlos@redhat.com; keydata=
  xsFNBFef5BoBEACvJ15QMMZh4stKHbz0rs78XsOdxuug37dumTx6ngrDCwZ61k7nHQ+uxLuo
  QvLSc6YJGBEfiNFbs1hvhRFNR7xJbzRYmin7kJZZ/06fH2cgTkQhN0mRBP8KsKKT+7SvvBL7
@@ -188,31 +187,36 @@ Autocrypt: addr=carlos@redhat.com; keydata=
  ryfF9FLmLQkM9soiwxGIt6k7ObkNsBRYzuM5q1lmDV6MA1llxUPmf9e5b3OFJ7gqXeRZ5niK
  hsfHTTi7JQ==
 Organization: Red Hat, LLC.
+Subject: CTI TAC Meeting Notes 2026-11-27
 X-Mimecast-Spam-Score: 0
-X-Mimecast-MFC-PROC-ID: Y6w5eU4KoMzXDzFssRLw-euyMy8Cz2BrCRWbCPW5MVI_1795796100
+X-Mimecast-MFC-PROC-ID: SZjXY4jv2Pqjl62Jw9PX3bs2GfWOj4TWyt4S5K5WGt0_1795796148
 X-Mimecast-Originator: redhat.com
 Content-Language: en-US
 Content-Type: text/plain; charset=UTF-8; format=flowed
-Content-Transfer-Encoding: 7bit
+Content-Transfer-Encoding: 8bit
 
-Joseph, Siddhesh, Sudi,
-
-We have a read-only git pull mirror for glibc online:
-https://git.glibc.coretoolchain.dev/glibc
-
-It follows the RFC on DNS service naming [1]
-It follows the RFC on horizontally scaled git pull mirrors [2].
-
-It is a 4 node geodns git pull mirror with 1 spare.
-
-Reports from NA (1 developer in Canada) indicate it is ~18% faster.
-Reports from EU (1 developer in Germany) indicate it is ~49% faster.
-Reports from APAC (2 developers in India) indicate it is between 28%-600% faster.
+Attendees:
+  * Carlos O'Donell
+  * Joseph Myers
+  * Siddhesh Poyarekar
+  * David Edelsohn
+  * Sudakshina Das
+  
+​Agenda:
+  * Planning for a governing board meeting with Arm, NVIDIA, and Red Hat.
+  * Currently 3 Premier members, whose TAC seats have been selected.
+  * Carlos: ACTION to add Sudi to be able to make changes to repo.
+  * Carlos: ACTION to email Jeff and Frank about their interest in continued participation on the TAC.
+  * Carlos: What are our expectations of participation in the TAC?
+  * Siddhesh: Attending meetings regularly and being part of the conversation.
+  * Sudi: My questions are mostly about strategy for the year and our goals.
+  * Carlos: Excited to note we've completed standing up a CTI read-only pull mirror via https://git.glibc.coretoolchain.dev/glibc
+  * Siddhesh: The effect of breaking this down has allowed us to move each piece forward. We are boiling the frog.
+  * Carlos: Note that glibc.gnu.org (which is website specific forwarding) forwards to the main glibc gnu website.
+  * Carlos: ACTION: Ask for testing the mirror.
 
 -- 
 Cheers,
 Carlos.
 
-[1] https://inbox.sourceware.org/libc-alpha/8e167d49-86c5-45ba-841d-f9f74151d596@redhat.com/
-[2] https://inbox.sourceware.org/libc-alpha/272e308a-a703-4824-b823-cd8e5266f00b@redhat.com/
 
